@@ -1,0 +1,5 @@
+sample,model,n,k,tau2_study,tau2_within,R2_study,R2_within,R2_total
+Primary_101,Test_time_AI_status,101,201,0.3789,0.1668,-0.0757,0.2274,0.0395
+Primary_101,Status_outcome_role_design_ecology,101,201,0.356,0.1581,-0.0107,0.2678,0.0951
+RCT_65,Test_time_AI_status,65,139,0.364,0.1814,-0.0274,0.2984,0.1101
+RCT_65,Status_plus_pedagogical_role,65,139,0.3387,0.1822,0.0439,0.2951,0.1498

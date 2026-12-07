@@ -1,0 +1,22 @@
+study_id,design,phase,outcome,contrast,yi,vi,source
+C016,QUASI,ON_TASK,Practice 2,Guided vs Unrestricted,0.3152758625998106,0.1687374764487094,M_SD_n_from_v2
+C016,QUASI,ON_TASK,Practice 3,Guided vs Unrestricted,0.1023553889146222,0.1668849297008305,M_SD_n_from_v2
+C016,QUASI,ON_TASK,Practice 4,Guided vs Unrestricted,-0.5351391535244753,0.1726327898673935,M_SD_n_from_v2
+C016,QUASI,OFF_TASK,Quiz 2,Guided vs Unrestricted,0.4980741165248332,0.1718349546989998,M_SD_n_from_v2
+C016,QUASI,OFF_TASK,Quiz 3,Guided vs Unrestricted,0.1414808765501863,0.167083684133946,M_SD_n_from_v2
+C016,QUASI,OFF_TASK,Quiz 4,Guided vs Unrestricted,0.726888002324293,0.1776742951650625,M_SD_n_from_v2
+C016,QUASI,OFF_TASK,Final Exam,Guided vs Unrestricted,0.7080805166938282,0.1771120420441957,M_SD_n_from_v2
+C025,RCT,ON_TASK,In-class Tasks (TNS),Hints-only vs Solution-only,0.1498238008040341,0.0955053234677067,M_SD_n_from_v2
+C025,RCT,OFF_TASK,Transfer (TNS),Hints-only vs Solution-only,1.2691883660276186,0.1144147512911887,M_SD_n_from_v2
+C048,RCT,ON_TASK,Phase 1 Utility,Scaffolded vs Unrestricted,-0.3681837330012643,0.0782265313581418,M_SD_n_from_v2
+C048,RCT,OFF_TASK,Phase 2 Repair,Scaffolded vs Unrestricted,0.92291157808318,0.115252846393159,mar_locked_prop_logOR
+C057,RCT,ON_TASK,Practice Problems,GPT Tutor vs GPT Base,0.7804878048780488,0.0240988721485024,beta_diff_ctrlSD
+C057,RCT,OFF_TASK,Unassisted Math Exam,GPT Tutor vs GPT Base,0.180505415162455,0.0085104719206558,mar_locked_beta_diff
+C059,RCT,ON_TASK,Assisted Originality,Regulated vs General AI,-0.6154597666182183,0.0317448018686625,M_SD_n_from_v2
+C059,RCT,ON_TASK,Assisted Usefulness,Regulated vs General AI,-0.5935518911311589,0.0316444727896459,M_SD_n_from_v2
+C059,RCT,OFF_TASK,Unaided Originality,Regulated vs General AI,0.4723664040630801,0.0311551779874569,M_SD_n_from_v2
+C059,RCT,OFF_TASK,Unaided Usefulness,Regulated vs General AI,0.4766124228080511,0.0311704407976367,M_SD_n_from_v2
+INC062,RCT,ON_TASK,Phase 3 Assisted Diagnosis,Scaffold-first vs Direct AI,0.3021951707106829,0.0150580387007649,OR_CI_logOR
+INC062,RCT,OFF_TASK,Phase 4 7-day Withdrawal,Scaffold-first vs Direct AI,0.432187572278354,0.0324565816112513,mar_locked_OR_CI
+INC140,QUASI,ON_TASK,LLM-Assisted Translation,Scaffolded D2R vs Unrestricted,-0.3270236084583327,0.0335020284651923,ANCOVA_Holm_p0.073_approx
+INC140,QUASI,OFF_TASK,84-day Unassisted Translation,Scaffolded D2R vs Unrestricted,0.69,0.0318877551020408,mar_locked

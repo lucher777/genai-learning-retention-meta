@@ -1,0 +1,6 @@
+analysis,n_studies,k_effects,g_removed,g_present,ratio,fieller_lo,fieller_hi,fieller_df,boot_valid,boot_median,boot_lo,boot_hi,p_boot_ratio_lt05
+A1_RCT_between_study_outcome_adjusted_T1_over_T0,65,139,0.2376,0.8691,0.2733,-0.0461,0.5148,21.9,1000,0.2729,-0.0658,0.5066,0.968
+A2_RCT_between_study_marginal_outcome_average,65,139,0.2354,0.867,0.2715,-0.0259,0.5251,27.3,1000,0.2826,0.0052,0.5236,0.961
+A3_RCT_between_study_unadjusted,65,139,0.2361,0.8668,0.2724,0.0164,0.5189,35.0,1000,0.2736,0.0168,0.5124,0.97
+A4_Within_study_paired_all_cohorts_n19,19,68,0.2223,0.7472,0.2976,-0.1676,0.656,17.0,1000,0.2811,-0.0806,0.6154,0.912
+A5_Within_study_paired_RCTs_only_n17,17,59,0.2048,0.8087,0.2533,-0.2753,0.583,15.2,1000,0.2429,-0.2049,0.5917,0.932

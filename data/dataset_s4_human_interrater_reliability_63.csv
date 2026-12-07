@@ -1,0 +1,10 @@
+metric,n,agreement_pct,cohen_kappa,gwet_ac1
+C1_C5_eligibility,63,98.4,0.9,0.981
+binary_inclusion,63,85.7,0.449,0.808
+five_category_inclusion,63,82.5,0.681,0.798
+test_time_ai_status_4cat,63,85.7,0.78,0.818
+study_design,63,84.1,0.712,0.806
+ai_use_type,63,92.1,0.55,0.913
+ai_pedagogical_role,63,73.0,0.631,0.67
+delegation_gradient_4level,63,71.4,0.585,0.631
+continuous_hedges_g_ICC_A1,25,92.0,0.9988,

@@ -1,0 +1,9 @@
+model,subset,n,k,est,lo,hi,df,p
+RCT assisted vs verified-removed,Peer-reviewed,47,89,0.703,0.418,0.988,8.5,0.0003934
+RCT assisted vs verified-removed,Preprint/grey,18,50,0.654,0.071,1.237,7.9,0.03229
+RCT moderation (present x peer_rev),All RCTs,65,139,-0.04,-0.815,0.735,16.9,0.915
+Paired drop,Peer-reviewed all,11,35,-0.624,-0.91,-0.337,6.0,0.001798
+Paired drop,Peer-reviewed RCTs,10,33,-0.613,-0.926,-0.301,5.4,0.003564
+Static AI-material unassisted,Peer-reviewed,11,19,0.538,0.284,0.792,8.2,0.001182
+Head-to-head multi-arm,Peer-reviewed,5,10,0.537,0.125,0.949,3.7,0.02316
+Head-to-head multi-arm,Preprint,5,10,0.478,0.082,0.874,3.4,0.03001

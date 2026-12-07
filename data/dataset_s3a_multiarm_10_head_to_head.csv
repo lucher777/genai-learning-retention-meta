@@ -1,0 +1,21 @@
+study_id,effect_id,design,contrast,outcome,yi,vi,guardrail_mech,guardrail_desc
+C016,C016-FINAL,QUASI,Guided vs Unrestricted,Final exam,0.708080516693828,0.177112042044196,HINT_WITHHOLD,Guided LLM scaffolding (withholding direct answers)
+C016,C016-Q2,QUASI,Guided vs Unrestricted,Quiz 2,0.498074116524833,0.171834954699,HINT_WITHHOLD,Guided LLM scaffolding (withholding direct answers)
+C016,C016-Q3,QUASI,Guided vs Unrestricted,Quiz 3,0.141480876550186,0.167083684133946,HINT_WITHHOLD,Guided LLM scaffolding (withholding direct answers)
+C016,C016-Q4,QUASI,Guided vs Unrestricted,Quiz 4,0.726888002324293,0.177674295165063,HINT_WITHHOLD,Guided LLM scaffolding (withholding direct answers)
+C025,C025-TNS,RCT,Hints-only vs Solution-only,Transfer (TNS),1.26918836602762,0.114414751291189,HINT_WITHHOLD,Error-correction hints without direct solution
+C048,C048-REP,RCT,Scaffolded vs Unrestricted,Phase 2 Repair,0.92291157808318,0.115252846393159,HINT_WITHHOLD,Metacognitive script scaffolding vs unrestricted AI
+C057,C057-EXAM,RCT,GPT Tutor vs GPT Base,Unassisted Math Exam,0.180505415162455,0.0085104719206558,HINT_WITHHOLD,GPT Tutor (hint guardrails) vs GPT Base
+C059,C059-ORIG,RCT,Regulated vs General AI,Unaided Originality,0.47236640406308,0.0311551779874569,HUMAN_FIRST_REFLECT,Think-first regulated AI vs open general AI
+C059,C059-USE,RCT,Regulated vs General AI,Unaided Usefulness,0.476612422808051,0.0311704407976368,HUMAN_FIRST_REFLECT,Think-first regulated AI vs open general AI
+C060,C060-AP,QUASI,Climate-control vs Standard,Writing Post,0.595779355637704,0.0522184565037755,HUMAN_FIRST_REFLECT,Climate-control structured prompts vs standard ChatGPT
+C060,C060-AD,QUASI,Climate-control vs Standard,Writing Delayed,0.761548658586629,0.0536247272462193,HUMAN_FIRST_REFLECT,Climate-control structured prompts vs standard ChatGPT
+C060,C060-LP,QUASI,Climate-control vs Standard,AI Literacy Post,0.839755122469793,0.0544074291607141,HUMAN_FIRST_REFLECT,Climate-control structured prompts vs standard ChatGPT
+C060,C060-LD,QUASI,Climate-control vs Standard,AI Literacy Del,0.927541516562595,0.0553770829059202,HUMAN_FIRST_REFLECT,Climate-control structured prompts vs standard ChatGPT
+C078,C078-REF,RCT,Reflective vs Direct Feedback,Delayed Transfer,0.39,0.0069203082004002,HUMAN_FIRST_REFLECT,Reflective/hybrid feedback vs direct GenAI feedback
+C078,C078-HYB,RCT,Hybrid vs Direct Feedback,Delayed Transfer,0.48,0.0069867767912321,HUMAN_FIRST_REFLECT,Reflective/hybrid feedback vs direct GenAI feedback
+INC044,INC044-MA01,RCT,Socratic vs Personalized LLM,Posttest Practice-Aligned,0.318460907093308,0.0203558275616802,HINT_WITHHOLD,Socratic multi-turn tutoring vs direct personalized explanation
+INC044,INC044-MA02,RCT,Socratic vs Personalized LLM,Posttest Pretest-Aligned,0.128452557926355,0.020142467537286,HINT_WITHHOLD,Socratic multi-turn tutoring vs direct personalized explanation
+INC044,INC044-MA03,RCT,Socratic vs Personalized LLM,Posttest Challenge,0.147562924117592,0.0201557206954175,HINT_WITHHOLD,Socratic multi-turn tutoring vs direct personalized explanation
+INC062,INC062-MA02,RCT,Scaffold-first vs Direct AI,Phase 4 7-day Withdrawal,0.432187572278354,0.0324565816112513,HUMAN_FIRST_REFLECT,Human-first scaffolding before AI vs direct-answer AI
+INC140,INC140-MA02,QUASI,Scaffolded D2R-MQM vs Unrestricted GPT-4o,84-day Unassisted Translation,0.69,0.0318877551020408,HUMAN_FIRST_REFLECT,D2R-MQM scaffolded LLM vs unrestricted GPT-4o

@@ -1,0 +1,11 @@
+﻿Category,Count,Percent_of_2085,Notes
+Missing 2 of 3 required domains,767,36.8%,Off-topic or missing two of GenAI/Exp/Edu criteria
+"Has GenAI + Edu, missing RE_EXP",669,32.1%,"Observational, survey, qualitative, or non-controlled studies"
+"Has Exp + Edu, missing RE_GENAI",328,15.7%,Non-generative AI or general educational experiments
+Missing all 3 domains,205,9.8%,Off-topic records or empty/minimal abstracts
+Title matched RE_REV exclusion,88,4.2%,"Reviews, meta-analyses, editorials, protocols, retractions"
+"Has GenAI + Exp, missing RE_EDU",28,1.3%,Non-educational/workplace/clinical non-learning experiments
+Total excluded by rule prefilter,2085,100.0%,"2,317 unique new Wave 2 records minus 232 dual-screened"
+Stratified random audit sample (seed=20261206),200,9.6%,Proportionally sampled across OpenAlex/arXiv/ERIC/PubMed
+Correctly excluded in 200-record audit,195,97.5%,Confirmed ineligible on full abstract inspection
+Potential false negatives in 200-record audit,5,2.5%,"Clopper-Pearson 95% CI [0.8%, 5.7%]; 2 T1 RCTs + 3 quasi-exp"
